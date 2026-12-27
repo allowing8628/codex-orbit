@@ -1,0 +1,21 @@
+# All outputs and test fixtures live here
+/build/
+/dist/
+/input/
+/.cache/
+__pycache__/
+*.py[cod]
+*.exe
+*.pdb
+*.res
+*.obj
+*.log
+*.bmp
+*.sqlite*
+.env
+.env.*
+.vs/
+.idea/
+.vscode/
+.venv/
+.ruff_cache/

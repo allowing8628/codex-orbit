@@ -1,0 +1,18 @@
+﻿星轨 Orbit  1.0.0  ·  Windows x64
+
+解压后运行 Orbit.exe，切回 Windows 版 Codex，星空会随当前窗口显示。
+再次运行 Orbit.exe 可打开独立的纯黑预览。按 1 至 4、方向键或空格切换，Esc 关闭预览。
+
+1  Astra  银河    2  Sol  太阳    3  Luna / Lunna  月亮    4  Terra  地球
+
+任务栏通知区域的银河图标可能藏在上箭头中。左键暂停或恢复，右键切换自动跟随、固定场景、亮度和 60 / 120 FPS，也可以退出。
+透明层保留 Codex 的原生底色，推荐使用深色主题。自动识别依赖本地状态写入，可能需发送一条消息后才更新。
+程序不联网，不修改 Codex 安装，不添加开机启动。关闭前台 Codex 后，星轨留在托盘等待下次使用。卸载时从托盘退出，再删除解压后的文件夹即可。
+
+Orbit runs as a click-through overlay when the Windows Codex app is in front.
+Launch Orbit.exe again for the standalone black-background preview. Use 1–4 or the arrow keys to switch scenes. Esc closes the preview.
+Left-click the tray icon to pause or resume. Right-click for manual scenes, brightness, frame rate or exit.
+No installer or administrator rights are required.
+
+代码采用 MIT + NO CLAUDE License（MITNC-1.0）。详见 LICENSE 和 ASSET_NOTICES.md。
+Source and documentation: https://github.com/allowing8628/codex-orbit
