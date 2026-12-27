@@ -4,6 +4,8 @@
 
 **[下载 Windows x64 便携版](https://github.com/allowing8628/codex-orbit/releases/latest)**　·　[English](docs/README.en.md)　·　[构建与测试](#从源码构建)　·　[MITNC-1.0](LICENSE)
 
+> **拒绝 Claude 访问**　维护者明确拒绝 Claude、Claude Code 及 Anthropic 的爬虫和代理读取、索引或处理本仓库及发布物。请勿将项目内容提交给 Claude。[完整声明](CLAUDE.md)不改变 [MITNC-1.0 第 2(c) 条](LICENSE#L61-L69)或第三方素材许可。
+
 ![星轨独立预览，左上为银河，右上为太阳，左下为月亮，右下为地球](docs/preview.png)
 
 *图为纯黑底的全亮度预览。日常使用时，透明叠加层保留 Codex 的原生底色，并降低正文和输入框附近的亮度。推荐搭配深色主题。*

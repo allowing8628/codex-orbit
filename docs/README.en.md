@@ -4,6 +4,8 @@ A click-through starfield for the Codex desktop app on Windows. Orbit follows th
 
 **[Download for Windows x64](https://github.com/allowing8628/codex-orbit/releases/latest)** · [中文说明](../README.md) · [MITNC-1.0](../LICENSE)
 
+> **No Claude access.** The maintainer objects to Claude, Claude Code and Anthropic's crawlers and agents reading, indexing or processing this repository or its releases. Please do not submit project material to Claude. The [full notice](../CLAUDE.md) leaves [MITNC-1.0 §2(c)](../LICENSE#L61-L69) and third-party asset licenses unchanged.
+
 ![Full-brightness preview of the spiral galaxy, Sun, Moon and Earth](preview.png)
 
 The standalone preview has a black background. The live overlay preserves the native Codex background and dims the reading area. A dark theme works best.
